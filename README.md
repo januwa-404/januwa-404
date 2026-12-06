@@ -1,22 +1,10 @@
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
+![Header](./github-header-banner.png)
 
-###
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Januda+%F0%9F%91%8B&style=hero)](https://gitshine.com/widgets)
 
-<br clear="both">
+## My GitHub
 
-<div data-importer="stats" align="center">
-  <p>
-    <img src="https://raw.githubusercontent.com/januwa-404/januwa-404/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=false&order=1" width="45%" alt="stats graph" />
-    <img src="https://raw.githubusercontent.com/januwa-404/januwa-404/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=7&theme=github_dark&hide_border=false&order=2" width="45%" alt="languages graph" />
-  </p>
-  <p>
-    <img src="https://streak-stats.demolab.com?user=januwa-404&locale=en&mode=daily&theme=github_dark&hide_border=false&border_radius=5&order=3" width="90%" alt="streak graph" />
-  </p>
-  <p>
-    <img src="https://raw.githubusercontent.com/januwa-404/januwa-404/activity-graph-output/activity-graph.svg?radius=16&theme=github-dark&area=true&order=5&hide_border=false" width="90%" alt="activity-graph graph" />
-  </p>
-</div>
+[![januwa-404's GitHub stats](https://gitshine.com/card/januwa-404)](https://gitshine.com/stats/januwa-404)
 
-###
+[![januwa-404's GitHub badges](https://gitshine.com/badges/januwa-404)](https://gitshine.com/stats/januwa-404#badges)
+
